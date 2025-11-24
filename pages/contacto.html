@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Contacto — Luxu Ecoglow</title>
+  
+  <!-- Conexión al CSS unificado -->
+  <link rel="stylesheet" href="../css/style-unificado.css">
+
+  <!-- Font Awesome (para íconos de teléfono, email, WhatsApp, etc.) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+  <!-- Navegación -->
+  <header>
+    <nav class="main-nav">
+      <ul class="nav-list">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="cuidado-facial.html">Cuidado Facial</a></li>
+        <li><a href="cuidado-capilar.html">Cuidado Capilar</a></li>
+        <li><a href="maquillaje.html">Maquillaje</a></li>
+        <li><a href="cuidado-corporal.html">Cuidado Corporal</a></li>
+        <li><a href="contacto.html" class="active">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contenido principal -->
+  <main class="contact-container">
+    <h1><i class="fa-solid fa-headset"></i> Contáctanos</h1>
+    <p class="subtitle">Estamos aquí para ayudarte. Escríbenos y te responderemos pronto.</p>
+
+    <!-- Datos de contacto -->
+    <div class="contact-info">
+      <p><i class="fas fa-phone"></i> <a href="tel:+57324484481">+57 324484481</a></p>
+      <p><i class="fas fa-envelope"></i> <a href="mailto:info@luxuecoglow.com">info@luxuecoglow.com</a></p>
+      <p><i class="fab fa-whatsapp"></i> <a href="https://wa.me/57324484481" target="_blank">WhatsApp</a></p>
+    </div>
+
+    <!-- Formulario -->
+    <form class="contact-form" onsubmit="return validarFormulario(event)">
+      <input type="text" id="nombre" placeholder="Nombre completo" required>
+      <input type="email" id="email" placeholder="Correo electrónico" required>
+      <textarea id="mensaje" placeholder="Escribe tu mensaje aquí..." rows="5" required></textarea>
+      <button class="btn" type="submit">Enviar</button>
+    </form>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <a href="../index.html" class="btn">Volver al inicio</a>
+    <p>&copy; 2025 Luxu Ecoglow — Todos los derechos reservados</p>
+  </footer>
+
+  <!-- Script de validación -->
+  <script>
+    function validarFormulario(e) {
+      e.preventDefault();
+      const nombre = document.getElementById('nombre').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const mensaje = document.getElementById('mensaje').value.trim();
+
+      if (!nombre || !email || !mensaje) {
+        alert("Por favor completa todos los campos.");
+        return false;
+      }
+      alert("✅ ¡Gracias! Tu mensaje ha sido enviado correctamente.");
+      document.querySelector(".contact-form").reset();
+      return true;
+    }
+  </script>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>

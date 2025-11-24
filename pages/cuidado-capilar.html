@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Cuidado Capilar — Luxu Ecoglow</title>
+  <link rel="stylesheet" href="../css/style-unificado.css">
+</head>
+<body>
+  <header>
+    <nav class="main-nav">
+      <ul class="nav-list">
+        <li><a href="../index.html">Inicio</a></li>
+        <li><a href="cuidado-facial.html">Cuidado Facial</a></li>
+        <li><a href="cuidado-capilar.html" class="active">Cuidado Capilar</a></li>
+        <li><a href="maquillaje.html">Maquillaje</a></li>
+        <li><a href="cuidado-corporal.html">Cuidado Corporal</a></li>
+        <li><a href="contacto.html">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+ <main class="container">
+  <section class="title-section">
+    <h1 class="page-title">
+      <i class="fa-solid fa-wand-magic-sparkles"></i> Catálogo — Cuidado Capilar
+    </h1>
+    <p class="page-description">
+      Encuentra productos seleccionados para reparar, nutrir y proteger tu cabello.
+    </p>
+  </section>
+</main>
+
+<!-- ====== Font Awesome para íconos ====== -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+
+    <section class="controls" style="max-width:1100px; margin:0 auto 1.6rem; display:flex; gap:12px; align-items:center; justify-content:space-between;">
+      <input id="search" placeholder="Buscar producto (ej. shampoo, mascarilla, serum)..." style="flex:1; padding:10px; border-radius:8px; border:1px solid #ddd;">
+      <div class="filters" style="display:flex; gap:8px; margin-left:12px;">
+        <button class="btn active" data-filter="all">Todos</button>
+        <button class="btn" data-filter="shampoo">Shampoo</button>
+        <button class="btn" data-filter="mascarilla">Mascarilla</button>
+        <button class="btn" data-filter="tratamiento">Tratamiento</button>
+      </div>
+    </section>
+
+    <!-- Importar Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+<!-- Contenido principal -->
+<main>
+  <section class="product-grid" style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:1rem; max-width:1100px; margin:0 auto 3rem;">
+
+    <!-- Shampoo nutritivo -->
+    <article class="product-card" data-category="shampoo" style="text-align:center; background:#fff; padding:1.5rem; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.08);">
+      <i class="fa-solid fa-bottle-droplet fa-3x" style="color:#3b82f6; margin-bottom:1rem;"></i>
+      <h3>Shampoo nutritivo</h3>
+      <p>Shampoo suave que limpia y aporta brillo</p>
+      <p><strong>$28.000</strong></p>
+    </article>
+
+    <!-- Mascarilla reparadora -->
+    <article class="product-card" data-category="mascarilla" style="text-align:center; background:#fff; padding:1.5rem; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.08);">
+      <i class="fa-solid fa-spa fa-3x" style="color:#10b981; margin-bottom:1rem;"></i>
+      <h3>Mascarilla reparadora</h3>
+      <p>Recupera la fibra capilar en 3 aplicaciones</p>
+      <p><strong>$42.000</strong></p>
+    </article>
+
+    <!-- Serum protector -->
+    <article class="product-card" data-category="tratamiento" style="text-align:center; background:#fff; padding:1.5rem; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.08);">
+      <i class="fa-solid fa-wand-magic-sparkles fa-3x" style="color:#f59e0b; margin-bottom:1rem;"></i>
+      <h3>Serum protector</h3>
+      <p>Protección térmica y brillo instantáneo</p>
+      <p><strong>$35.000</strong></p>
+    </article>
+
+    <!-- Shampoo hidratante -->
+    <article class="product-card" data-category="shampoo" style="text-align:center; background:#fff; padding:1.5rem; border-radius:10px; box-shadow:0 4px 10px rgba(0,0,0,0.08);">
+      <i class="fa-solid fa-droplet fa-3x" style="color:#06b6d4; margin-bottom:1rem;"></i>
+      <h3>Shampoo hidratante</h3>
+      <p>Ideal para cabello seco y quebradizo</p>
+      <p><strong>$30.000</strong></p>
+    </article>
+
+  </section>
+</main>
+
+  <footer style="text-align:center; padding:1.2rem 0;">
+    <a href="../index.html" class="btn">Volver al inicio</a>
+  </footer>
+
+  <script src="../js/script.js"></script>
+</body>
+</html>
